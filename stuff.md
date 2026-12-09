@@ -1,4 +1,4 @@
-![Image](diagnostico-sm.gif)
+![Image](diagnostico.gif)
 
 ---
 ### Como gotas
