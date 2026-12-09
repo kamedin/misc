@@ -1,5 +1,41 @@
+[Diagnóstico](#diagnostico)\
+[Como gotas](#como_gotas)\
+[Lección](#leccion)\
+[Lágrimas de cocodrilo](#lagrimas_de_cocodrilo)\
+[Life expectancy](#life_expectancy)\
+[Escenario (lógico)](#escenario_logico)\
+[Flores](#flores)\
+[Panfletos verdes](#panfletos_verdes)\
+[Dots](#dots)\
+[Bell Ville 10 AM](#bell_ville_10_am)\
+[Pálido](#palido)\
+[Sustancia](#sustancia)\
+[Catálogo](#catalogo)\
+[Memento](#memento)\
+[En la rueca](#en_la_rueca)\
+[Serpiente](#serpiente)\
+[Tresillos](#tresillos)\
+[Postal](#postal)\
+[Consejos](#consejos)\
+[Fauxtalk](#fauxtalk)\
+[En exceso de soles](#en_exceso_de_soles)\
+[Protocolo](#protocolo)\
+[Quickies](#quickies)\
+[La santa](#la_santa)\
+[The snob's death](#the_snob_s_death)\
+[s/t](#dibujo_consonantes)\
+[Pe a pa](#pe_a_pa)\
+[La fiesta](#la_fiesta)\
+[s/t](#bien_que_podria)\
+[Sampling](#sampling)\
+[s/t](#deci_que_esta_chopin)\
+[Yo nunca quise ser astronauta](#yo_nunca_quise_ser_astronauta)
+
+---
+<a id="diagnostico"></a>
 ![Image](diagnostico.gif)
 
+<a id="como_gotas"></a>
 ### Como gotas
 
 De mares\
@@ -69,6 +105,7 @@ y caricias de brisa\
 entre sombras.
 
 ---
+<a id="leccion"></a>
 ### Lección
 
 La mañana, hijo mío,\
@@ -94,6 +131,7 @@ Se queda en los rincones.
 
 
 ---
+<a id="lagrimas_de_cocodrilo"></a>
 ### Lágrimas de cocodrilo
 
 Se niega.\
@@ -109,6 +147,7 @@ Voluntad de las aguas deshacerse\
 sobre los corazones inundados.
 
 ---
+<a id="life_expectancy"></a>
 ### Life expectancy
 
 20 días\
@@ -148,6 +187,7 @@ a una faz detestable\
 de la tierra.
 
 ---
+<a id="escenario_logico"></a>
 *Soez\
 Corrosión de\
 Ocho\
@@ -249,6 +289,7 @@ no existe\
 en esta tarde imbécil.
 
 ---
+<a id="flores"></a>
 ### Flores
 
 Una palabra\
@@ -366,6 +407,7 @@ de pronto\
 ya no hay nada.
 
 ---
+<a id="panfletos_verdes"></a>
 ### Panfletos verdes
 y musas\
 y musas.\
@@ -479,6 +521,7 @@ Déjame con tus manos.\
 Morir en una acera.
 
 ---
+<a id="dots"></a>
 ### Dots
 
 colosal escultura\
@@ -540,6 +583,7 @@ es tan tarde
 bésame
 
 ---
+<a id="bell_ville_10_am"></a>
 ### Bell Ville 10 AM 
 
 Este informe es frío.\
@@ -585,6 +629,7 @@ Qué sé yo.\
 Por costumbre.
 
 ---
+<a id="palido"></a>
 ### Pálido
 
 Tu rostro cansado\
@@ -682,6 +727,7 @@ de tu garganta sale un chirrido horrendo
 silencio.)
 
 ---
+<a id="sustancia"></a>
 ### Sustancia
 
 óxido\
@@ -733,6 +779,7 @@ de la bañera llena de sangre por qué por qué
 pero el libreto te convence*
 
 ---
+<a id="catalogo"></a>
 ### Catálogo
 
 no se puede estar más triste\
@@ -817,6 +864,7 @@ convertirse en un chorro de anécdotas estúpidas\
 hasta caerse lívido.
 
 ---
+<a id="memento"></a>
 ### Memento
 
 Vas a enterrar un cuerpo fútil.\
@@ -840,6 +888,7 @@ de un minuto, una hora.\
 Después vendrá el olvido.
 
 ---
+<a id="en_la_rueca"></a>
 ### En la rueca
 
 repito que la luna está de mora\
@@ -906,6 +955,7 @@ morirme
 repetirnos.
 
 ---
+<a id="serpiente"></a>
 ### Serpiente
 
 duermo. un ruido, a golpe. pienso: "flasheé. fue muy opaco. casi electrónico." intuyo, de todos modos, que hay una serpiente al pie de la cama. "las serpientes son buenas. malo es el iva. no la voy a asustar." me pregunto si podré escapar. ensayo una imagen de dormir con la serpiente entre los pies. me parece tierna. (tengo tortugas, desde chico; los ojos redondos y la sonrisa dura no me aterran. excepto en hombres.) "pero voy a dar vueltas y la voy a pisar y zac". con lentísimos movimientos de butó, recupero el brazo colgante del costado. "tengo que saltar. como langosta. pero antes retraer las piernas. un segundo de sobra y soy boleta." más butó. y la cabeza al frente. estoy listo. es la mesa de luz, la puerta, un giro y libertad. o no.
@@ -913,6 +963,7 @@ duermo. un ruido, a golpe. pienso: "flasheé. fue muy opaco. casi electrónico."
 ah. ya está. qué bueno el mate. necesito un gato. los sueños son mascotas peligrosas.
 
 ---
+<a id="tresillos"></a>
 ### Tresillos
 
 En esta zona se registra\
@@ -946,6 +997,7 @@ tenéme en cuenta digo al menos mencioná mi nombre\
 siempre es un placer que me confundan con dioses muertos
 
 ---
+<a id="postal"></a>
 ### Postal
 
 Caras dormidas\
@@ -989,6 +1041,7 @@ es un día cualquiera en este pueblo
 El forastero será enterrado a las ocho
 
 ---
+<a id="consejos"></a>
 ### Consejos
 
 nunca llegues tarde al carnaval recuerda que tomará dos meses atravesar las costas demasiado empinadas o demasiado blandas y también los bosques intrincados y las ciudades llenas de aceite y grasa donde te golpearán si estás desnudo temiendo el contagio de afecciones antiguas digamos la poliomielitis o la tuberculosis en sus formas barrocas donde todo es onerosamente dual y acaba por convertirse en pequeños arabescos importados de rusia o de las llanuras grises y lamentables que gobierna babur.
@@ -1004,6 +1057,7 @@ como te distraerás en el caso mejor salvarás el cable y la torreta y el pozo d
 entonces el soldado vislumbrará el perímetro circular e imperfecto y alucinará inmediatamente un huevo luminoso de cuyas yemas múltiples brotarán largas huestes decapitadas con armaduras llenas de un óxido musgoso y rancio porque los soldados suelen confundir la guerra con el mundo y todo lo convierten en una caricatura de la muerte el soldado echará a reír y se ahogará en sus lágrimas y podrás quedarte con su uniforme pero deja las balas que no te servirán para llegar al carnaval antes de que babur señale el fin de las patrañas y se dicte un siglo de horrible silencio burocrático que acabará mucho después de la dolencia turbia y recargada dispuesta con decoro y ánimo sincero para tu fulminación.
 
 ---
+<a id="fauxtalk"></a>
 ### Fauxtalk
 
 tenés frases chiquitas frases punteaditas frases con un fleco a los costados para más glamour\
@@ -1021,6 +1075,7 @@ bernardo neustadt celebra su gloriosa posteridad
 para esto me quedo comiendo yogur en el patio de mi casa
 
 ---
+<a id="en_exceso_de_soles"></a>
 ### En exceso de soles
 
 Tenéme al menos el falso respeto mutuo de las rosas. Vas a ser viejo mientras tiño de rojo los brazos de una reina muerta. Vas a ser joven otra vez sólo para que ella toque tus labios preciosos y una fibra de mí sacuda el universo.
@@ -1030,6 +1085,7 @@ Somos la presa fácil, pero vos no me creés y el llanto se vuelve espeso y se m
 Esta ficción tiene sabor a grosería.
 
 ---
+<a id="protocolo"></a>
 ### Protocolo
 
 paráte sobre la cama\
@@ -1161,6 +1217,7 @@ y por favor dejá el imperativo\
 a los malos poetas
 
 ---
+<a id="quickies"></a>
 ### Quickies
 
 Lerda cuelga la canoa sobre el río\
@@ -1243,6 +1300,7 @@ afuera hay como ruidos
 Es una falsa lluvia que me invento para estirar la noche
 
 ---
+<a id="la_santa"></a>
 ### La santa
 
 brega por una noche sin marea\
@@ -1282,6 +1340,7 @@ si se la mira fijo, a las pupilas\
 puede verse una niña
 
 ---
+<a id="the_snob_s_death"></a>
 ### The snob's death
 
 en el comienzo de la digamos noche de la digamos luna\
@@ -1323,6 +1382,7 @@ es que nunca se sabe cuándo es cierta la muerte\
 
 ---
 
+<a id="dibujo_consonantes"></a>
 dibujo consonantes\
 como si recordara garabatos prenatales
 
@@ -1349,6 +1409,7 @@ todas que me recuerdan tu panza tu labio roto y los cimbronazos del caos primige
 las vocales no
 
 ---
+<a id="pe_a_pa"></a>
 ### Pe a pa
 
 sí es revulsivo pero también más cosas, también es levantarse y acordarse de vos sí rodrigo de vos dividiendo el flequillo con una barra una raíz cuadrada de los mil perros que te corren cuando te gritan los teros y los mil teros del picoteo de la subconciencia, los picoteros y blandos cómodos mercaderes de oferta lanzamiento en el acuario vistoso de una vía falsamente pública o tanta putrefacta fragancia de flores muertas muy lejanas en el pasillo de espaldas que se vuelven paredones de fusilamiento, noche tortuosa sin cigarrillos pero llena de meos y guadañas pintarrajeadas como labios fofos en esta esquina en la otra
@@ -1362,6 +1423,7 @@ en el fondo del hueco que vigilan los mil cardúmenes de la explosión de la ret
 cómo se llega rodrigo a la sonrisa ausente
 
 ---
+<a id="la_fiesta"></a>
 ### La fiesta
 
 para ser de tu parte\
@@ -1406,6 +1468,7 @@ perdón, es la alegría
 
 ---
 
+<a id="bien_que_podria"></a>
 bien que podría el sol no salir un par de días\
 tregua es mucho decir por una noche\
 larga continua turbia y sin destrozos\
@@ -1424,6 +1487,7 @@ sin destellos espurios ni sonrisas\
 por tanta caminata y tanto ruido
 
 ---
+<a id="sampling"></a>
 ### Sampling
 
 Tengo un par de cosas\
@@ -1599,6 +1663,7 @@ pero nunca jamás me robes el trabajo
 
 ---
 
+<a id="deci_que_esta_chopin"></a>
 decí que está chopin\
 muy especialmente esta mañana decí que está chopin\
 tan de sus tres cuartos que nunca suman justo\
@@ -1645,6 +1710,7 @@ algo se tropezó en este espacio esta mañana\
 no llegué a averiguar lo que buscaba
 
 ---
+<a id="yo_nunca_quise_ser_astronauta"></a>
 ### Yo nunca quise ser astronauta
 
 horrendo\
