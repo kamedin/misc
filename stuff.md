@@ -1,5 +1,6 @@
 [Diagnóstico](#diagnostico)\
 [Como gotas](#como_gotas)\
+[Cúmulo de nieves](#cumulo_de_nieves)\
 [Lección](#leccion)\
 [Lágrimas de cocodrilo](#lagrimas_de_cocodrilo)\
 [Life expectancy](#life_expectancy)\
@@ -103,6 +104,91 @@ y susurros\
 melodías de magia\
 y caricias de brisa\
 entre sombras.
+
+---
+<a id="cumulo_de_nieves"></a>
+*A otro pájaro\
+Que nunca ha sido\
+Aunque digan mis ojos\
+Lo contrario. (\*)*
+
+### Cúmulo de nieves
+Como de un capullo extractas\
+Hacia halos\
+Que se dibujan, lejos\
+Y dioses\
+De barro.
+
+A veces he caído entre las aguas\
+Más frías\
+Como de un lugar quitado\
+Hacia el plácido\
+Moverse de una costa quieta\
+Teñido de un color violáceo\
+Con las manos\
+Ajadas\
+Y un retazo de lágrima en los labios.
+
+Cúmulo de verbos\
+Uno en el otro, separados\
+Por sigilos abstractos\
+Desde historias\
+Disueltas por un tiempo líquido\
+Que cae de montañas\
+Pálidas\
+Y me duele en las manos\
+Glacial\
+Inexorable.
+
+En una mínima fracción de nieve\
+Fui un esbozo inexacto de tus brazos\
+Y me impregnó del sueño\
+La mágica inmersión de una mirada\
+Justamente afincada\
+En una arista leve de mis ojos\
+Tan mansos. (\*)
+
+Sensaciones\
+Esplendores sutiles que se irradian\
+Fugaces\
+Sobre el oscuro plano que define\
+Mi escenario.
+
+Te fuiste\
+Y te irás quince veces\
+En quince días sórdidos\
+De barro\
+Como dioses eternos\
+Su silencio de piedra\
+Y una extraña congoja\
+Deslizándose muda sobre un lago\
+Entero de penumbras\
+O de llantos\
+Helados.
+
+Cúmulo de nieves\
+Así se despereza un pájaro\
+Nacido en un capullo estéril\
+Con un ala de piedra, silenciosa\
+Tan muerto, desde siempre\
+Sé que no vuelves\
+Ni has venido\
+Transcurren los paisajes en un cristal remoto\
+Y sangro\
+Casi extinto\
+La cálida caricia que tus manos no dieron\
+No siendo\
+Jamás manos.
+
+No existo.
+
+(\*) Inexactos, mis ojos.\
+Tan ásperos mis labios.\
+A veces yo quisiera\
+Ya no verte\
+No embrujarme en el día que comienza\
+Con tu voz\
+Que es un canto.
 
 ---
 <a id="leccion"></a>
