@@ -31,8 +31,8 @@
 [s/t](#deci_que_esta_chopin)\
 [Yo nunca quise ser astronauta](#yo_nunca_quise_ser_astronauta)
 
----
 <a id="diagnostico"></a>
+---
 ![Image](diagnostico.gif)
 
 <a id="como_gotas"></a>
