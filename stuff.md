@@ -805,7 +805,9 @@ abrís la puerta
 
 te mirás al espejo
 
-*tu cuerpo – no tiene – piel*
+
+tu cuerpo – no tiene – piel
+
 
 de tu garganta sale un chirrido horrendo
 
