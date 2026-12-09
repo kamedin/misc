@@ -1812,7 +1812,7 @@ creo que son tus sueños
 esa gente que quiere tomarse el bondi a marte\
 digo qué piensan hacer en el camino\
 leer el diario\
-leer un libro de chopra revisar el feibuq\
+leer un libro de chopra revisar el feibuc\
 tomar jugo de pomelo qué ridículo\
 a 50 cm de un vacío espantoso que te estruja las tripas\
 separado por una pobre lata con aires de segura\
