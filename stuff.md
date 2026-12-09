@@ -1463,7 +1463,7 @@ y sin demora se pronuncia "esto ya se ha visto"\
 justo antes de perder los labios por efecto de un ácido viscoso
 
 lo divertido de ser tan progresista\
-es que nunca se sabe cuándo es cierta la muerte\
+es que nunca se sabe cuándo es cierta la muerte
 
 ---
 
