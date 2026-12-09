@@ -771,7 +771,6 @@ no sabés cómo pero de tu garganta sale un chirrido horrendo\
 corte\
 silencio.
 
-\
 Un sonido breve, amable\
 una luz que se enciende
 
@@ -805,9 +804,7 @@ abrís la puerta
 
 te mirás al espejo
 
-
-tu cuerpo – no tiene – piel
-
+*tu cuerpo – no tiene – piel*
 
 de tu garganta sale un chirrido horrendo
 
